@@ -1,0 +1,13 @@
+table, td, th {
+    border: 1px solid black;
+    }
+
+    #coldest {
+        background-color: blue;
+
+    }
+    .hot{
+        background-color: red;
+
+
+    }
